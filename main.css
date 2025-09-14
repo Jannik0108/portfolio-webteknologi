@@ -1,0 +1,74 @@
+h1 {
+    text-align: center;
+    padding: 10px;
+    font-size: 50px;
+    font-family: Arial sans-serif;
+}
+
+* {
+    background-color: cornflowerblue;
+}
+
+#aboutme {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+
+#aboutme img {
+    width: 400px;
+    height: 500px;
+}
+
+#aboutme p {
+    max-width: 700px;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: skyblue;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+.sectiontitle {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 30px;
+    font-family: Arial sans-serif;
+}
+
+.lists {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 2px;
+    margin-top: 20px;
+}
+
+.lists ul {
+    background-color: skyblue;
+    list-style-type: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    max-width: 700px;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+.lists li {
+    background-color: skyblue;
+    padding: 5px 0;
+}
+
+
+footer nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;}
+
+hr {
+    border: 1px solid;
+}
